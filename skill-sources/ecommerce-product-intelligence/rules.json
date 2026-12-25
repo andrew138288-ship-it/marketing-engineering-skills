@@ -1,0 +1,317 @@
+[
+  {
+    "id": "E01",
+    "page": 1,
+    "module": "blue-ocean-research",
+    "action": "比较同市场同周期搜索量与有效商品数",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E02",
+    "page": 1,
+    "module": "blue-ocean-research",
+    "action": "组合人群场景材质痛点长尾词",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E03",
+    "page": 1,
+    "module": "blue-ocean-research",
+    "action": "采样竞品差评并聚类保留链接",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E04",
+    "page": 1,
+    "module": "blue-ocean-research",
+    "action": "追踪搜索联想与问答趋势",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E05",
+    "page": 1,
+    "module": "blue-ocean-research",
+    "action": "计算前三品牌销量集中度",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E06",
+    "page": 2,
+    "module": "factory-sourcing",
+    "action": "核验执照产线地址及样品",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E07",
+    "page": 2,
+    "module": "factory-sourcing",
+    "action": "拆解材料人工设备损耗及税费",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E08",
+    "page": 2,
+    "module": "factory-sourcing",
+    "action": "询问模具规格装箱含税阶梯报价",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E09",
+    "page": 2,
+    "module": "factory-sourcing",
+    "action": "谈判小批试单及非约束复购条件",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E10",
+    "page": 2,
+    "module": "factory-sourcing",
+    "action": "验证独立备选工厂及产能",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E11",
+    "page": 3,
+    "module": "product-innovation",
+    "action": "按差评频率设计配件改良",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E12",
+    "page": 3,
+    "module": "product-innovation",
+    "action": "测试场景套装的支付意愿",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E13",
+    "page": 3,
+    "module": "product-innovation",
+    "action": "比较包装成本与真实感知价值",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E14",
+    "page": 3,
+    "module": "product-innovation",
+    "action": "测试实用赠品的增量贡献",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E15",
+    "page": 3,
+    "module": "product-innovation",
+    "action": "核验商标及专利资格后申请保护",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E16",
+    "page": 4,
+    "module": "ctr-optimization",
+    "action": "按同流量来源比较CTR与成交",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E17",
+    "page": 4,
+    "module": "ctr-optimization",
+    "action": "使用真实可复现效果对比",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E18",
+    "page": 4,
+    "module": "ctr-optimization",
+    "action": "分析竞品首图并遵守平台图片规范",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E19",
+    "page": 4,
+    "module": "ctr-optimization",
+    "action": "突出单一核心利益与清晰主体",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E20",
+    "page": 4,
+    "module": "ctr-optimization",
+    "action": "测试前三秒真实功能演示",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E21",
+    "page": 5,
+    "module": "lean-product-testing",
+    "action": "预设单款预算周期样本及止损",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E22",
+    "page": 5,
+    "module": "lean-product-testing",
+    "action": "同时监测加购率成交率及退款",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E23",
+    "page": 5,
+    "module": "lean-product-testing",
+    "action": "合规预售或代发验证履约后备货",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E24",
+    "page": 5,
+    "module": "lean-product-testing",
+    "action": "按增量贡献利润逐步分配预算",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E25",
+    "page": 5,
+    "module": "lean-product-testing",
+    "action": "建立周期性新品实验与淘汰机制",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E31",
+    "page": 7,
+    "module": "channel-arbitrage",
+    "action": "比较同规格各渠道实际成交净价",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E32",
+    "page": 7,
+    "module": "channel-arbitrage",
+    "action": "验证短视频演示能否产生购买需求",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E33",
+    "page": 7,
+    "module": "channel-arbitrage",
+    "action": "使用授权素材按渠道重做卖点",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E34",
+    "page": 7,
+    "module": "channel-arbitrage",
+    "action": "遵守社区规则验证垂直客群支付意愿",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E35",
+    "page": 7,
+    "module": "channel-arbitrage",
+    "action": "多渠道分销并同步库存",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E36",
+    "page": 8,
+    "module": "inventory-management",
+    "action": "计算库存周转与库存投资毛利回报",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E37",
+    "page": 8,
+    "module": "inventory-management",
+    "action": "按销量贡献与波动分类库存",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E38",
+    "page": 8,
+    "module": "inventory-management",
+    "action": "按库龄需求及残值制定清仓方案",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E39",
+    "page": 8,
+    "module": "inventory-management",
+    "action": "验证赠品组合的增量利润与合规性",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E40",
+    "page": 8,
+    "module": "inventory-management",
+    "action": "按交期需求和安全库存计算补货点",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E41",
+    "page": 9,
+    "module": "cross-border-niche",
+    "action": "核算实重体积重及跨境完整成本",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E42",
+    "page": 9,
+    "module": "cross-border-niche",
+    "action": "验证园艺宠物手作等细分需求",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E43",
+    "page": 9,
+    "module": "cross-border-niche",
+    "action": "采集海外公开求购信号并核验",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E44",
+    "page": 9,
+    "module": "cross-border-niche",
+    "action": "核验目的国知识产权产品安全及平台政策",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E45",
+    "page": 9,
+    "module": "cross-border-niche",
+    "action": "按本地尺寸电压语言及包装适配",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E46",
+    "page": 10,
+    "module": "seasonal-intelligence",
+    "action": "验证淡季获客成本与需求",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E47",
+    "page": 10,
+    "module": "seasonal-intelligence",
+    "action": "按交期倒排打样上架及推广日历",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E48",
+    "page": 10,
+    "module": "seasonal-intelligence",
+    "action": "按地区气候与历史需求分批推广",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E49",
+    "page": 10,
+    "module": "seasonal-intelligence",
+    "action": "根据剩余销售窗口限制补货",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  },
+  {
+    "id": "E50",
+    "page": 10,
+    "module": "seasonal-intelligence",
+    "action": "经同意向季节客户推荐相关常青品",
+    "acceptance": "记录输入数据、来源链接或文件定位、采集日期、计算或验证结果；不足则标记待验证，不得宣称通过"
+  }
+]
