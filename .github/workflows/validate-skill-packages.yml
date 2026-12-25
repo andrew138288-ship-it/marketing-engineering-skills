@@ -1,0 +1,65 @@
+name: Validate skill packages
+
+on:
+  push:
+    paths:
+      - "skill-packages/**"
+      - ".github/workflows/validate-skill-packages.yml"
+  pull_request:
+    paths:
+      - "skill-packages/**"
+      - ".github/workflows/validate-skill-packages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate ZIP integrity and required files
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile, BadZipFile
+
+          archives = sorted(Path("skill-packages").glob("*.zip"))
+          if not archives:
+              raise SystemExit("No skill archives found")
+
+          required = {"SKILL.md", "README.md", "rules.json"}
+          failures = []
+          for archive in archives:
+              try:
+                  with ZipFile(archive) as zf:
+                      bad_member = zf.testzip()
+                      names = set(zf.namelist())
+                      if bad_member:
+                          failures.append(f"{archive}: CRC failure at {bad_member}")
+                      roots = {name.split("/", 1)[0] for name in names if "/" in name}
+                      root = next(iter(roots)) if len(roots) == 1 else None
+                      if root:
+                          present = {name[len(root) + 1:] for name in names if name.startswith(root + "/")}
+                      else:
+                          present = names
+                      missing = required - present
+                      if missing:
+                          failures.append(f"{archive}: missing {sorted(missing)}")
+                      print(f"PASS {archive}: {len(names)} entries")
+              except BadZipFile as exc:
+                  failures.append(f"{archive}: invalid ZIP ({exc})")
+
+          if failures:
+              raise SystemExit("\\n".join(failures))
+          PY
+      - name: Validate package index
+        run: |
+          test -s skill-packages/README.md
+          grep -q "Mental Models" skill-packages/README.md
+          grep -q "Ecommerce Product Intelligence" skill-packages/README.md
+          grep -q "Viral Content Engineering" skill-packages/README.md
