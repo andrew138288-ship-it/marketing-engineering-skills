@@ -1,0 +1,40 @@
+{
+  "market": "US",
+  "platform": "Amazon",
+  "category": "home and garden",
+  "currency": "USD",
+  "period": "30d",
+  "budget": 500,
+  "target_contribution_profit": 8,
+  "candidates": [
+    {
+      "id": "sample-01",
+      "product": "Example organizer",
+      "search_volume": 12000,
+      "valid_listings": 1500,
+      "net_price": 24.99,
+      "procurement": 7,
+      "packaging": 1,
+      "shipping": 3,
+      "duties": 0,
+      "payment_fee": 1.25,
+      "expected_service_loss": 0.75,
+      "acquisition_cost": 2.5,
+      "evidence": [
+        {
+          "source": "https://example.com/research",
+          "collected_at": "2026-12-25",
+          "metric": "search_volume",
+          "value": 12000
+        }
+      ]
+    }
+  ],
+  "experiment": {
+    "budget": 100,
+    "minimum_sample": 100,
+    "window_days": 14,
+    "stop_loss": 100,
+    "success_metric": "contribution_profit"
+  }
+}
