@@ -1,0 +1,15 @@
+test_approval (test_verify.Tests.test_approval) ... ok
+test_coverage (test_verify.Tests.test_coverage) ... ok
+test_evidence (test_verify.Tests.test_evidence) ... ok
+test_high_risk (test_verify.Tests.test_high_risk) ... ok
+test_loss (test_verify.Tests.test_loss) ... ok
+test_missing (test_verify.Tests.test_missing) ... ok
+test_models (test_verify.Tests.test_models) ... ok
+test_nan (test_verify.Tests.test_nan) ... ok
+test_options (test_verify.Tests.test_options) ... ok
+test_valid (test_verify.Tests.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK

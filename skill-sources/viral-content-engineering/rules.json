@@ -1,0 +1,352 @@
+[
+  {
+    "id": "R01",
+    "module": "hook-engine",
+    "source_page": 1,
+    "action": "去掉寒暄",
+    "metric": "3秒留存率"
+  },
+  {
+    "id": "R02",
+    "module": "hook-engine",
+    "source_page": 1,
+    "action": "首帧与字幕互补",
+    "metric": "3秒留存率"
+  },
+  {
+    "id": "R03",
+    "module": "hook-engine",
+    "source_page": 1,
+    "action": "具体痛点与真实数字",
+    "metric": "3秒留存率"
+  },
+  {
+    "id": "R04",
+    "module": "hook-engine",
+    "source_page": 1,
+    "action": "提出可兑现的悬念",
+    "metric": "3秒留存率"
+  },
+  {
+    "id": "R05",
+    "module": "hook-engine",
+    "source_page": 1,
+    "action": "生成五种开头",
+    "metric": "3秒留存率"
+  },
+  {
+    "id": "R06",
+    "module": "emotion-engine",
+    "source_page": 2,
+    "action": "选择真实情绪",
+    "metric": "分享率"
+  },
+  {
+    "id": "R07",
+    "module": "emotion-engine",
+    "source_page": 2,
+    "action": "使用具体生活细节",
+    "metric": "分享率"
+  },
+  {
+    "id": "R08",
+    "module": "emotion-engine",
+    "source_page": 2,
+    "action": "提供表达价值",
+    "metric": "分享率"
+  },
+  {
+    "id": "R09",
+    "module": "emotion-engine",
+    "source_page": 2,
+    "action": "平等共情",
+    "metric": "分享率"
+  },
+  {
+    "id": "R10",
+    "module": "emotion-engine",
+    "source_page": 2,
+    "action": "提炼可独立传播的结论",
+    "metric": "分享率"
+  },
+  {
+    "id": "R11",
+    "module": "saveable-content",
+    "source_page": 3,
+    "action": "转化为清单步骤表格",
+    "metric": "收藏率"
+  },
+  {
+    "id": "R12",
+    "module": "saveable-content",
+    "source_page": 3,
+    "action": "实际调查并注明来源",
+    "metric": "收藏率"
+  },
+  {
+    "id": "R13",
+    "module": "saveable-content",
+    "source_page": 3,
+    "action": "正误对照",
+    "metric": "收藏率"
+  },
+  {
+    "id": "R14",
+    "module": "saveable-content",
+    "source_page": 3,
+    "action": "匹配真实搜索词",
+    "metric": "收藏率"
+  },
+  {
+    "id": "R15",
+    "module": "saveable-content",
+    "source_page": 3,
+    "action": "提供立即可执行动作",
+    "metric": "收藏率"
+  },
+  {
+    "id": "R16",
+    "module": "contrarian-topic",
+    "source_page": 4,
+    "action": "列十条常见观点并找边界",
+    "metric": "点击率"
+  },
+  {
+    "id": "R17",
+    "module": "contrarian-topic",
+    "source_page": 4,
+    "action": "缩小问题范围",
+    "metric": "点击率"
+  },
+  {
+    "id": "R18",
+    "module": "contrarian-topic",
+    "source_page": 4,
+    "action": "提供反例与证据",
+    "metric": "点击率"
+  },
+  {
+    "id": "R19",
+    "module": "contrarian-topic",
+    "source_page": 4,
+    "action": "解释可公开的行业机制",
+    "metric": "点击率"
+  },
+  {
+    "id": "R20",
+    "module": "contrarian-topic",
+    "source_page": 4,
+    "action": "记录真实问题",
+    "metric": "点击率"
+  },
+  {
+    "id": "R21",
+    "module": "personal-brand",
+    "source_page": 5,
+    "action": "组合真实经历与视角",
+    "metric": "关注转化率"
+  },
+  {
+    "id": "R22",
+    "module": "personal-brand",
+    "source_page": 5,
+    "action": "聚焦细分受众",
+    "metric": "关注转化率"
+  },
+  {
+    "id": "R23",
+    "module": "personal-brand",
+    "source_page": 5,
+    "action": "明确价值立场",
+    "metric": "关注转化率"
+  },
+  {
+    "id": "R24",
+    "module": "personal-brand",
+    "source_page": 5,
+    "action": "固定视觉识别",
+    "metric": "关注转化率"
+  },
+  {
+    "id": "R25",
+    "module": "personal-brand",
+    "source_page": 5,
+    "action": "记录真实成长",
+    "metric": "关注转化率"
+  },
+  {
+    "id": "R26",
+    "module": "visual-pacing",
+    "source_page": 6,
+    "action": "封面单焦点",
+    "metric": "完播率"
+  },
+  {
+    "id": "R27",
+    "module": "visual-pacing",
+    "source_page": 6,
+    "action": "短段落与留白",
+    "metric": "完播率"
+  },
+  {
+    "id": "R28",
+    "module": "visual-pacing",
+    "source_page": 6,
+    "action": "测试画面切换节奏",
+    "metric": "完播率"
+  },
+  {
+    "id": "R29",
+    "module": "visual-pacing",
+    "source_page": 6,
+    "action": "用图解释关系",
+    "metric": "完播率"
+  },
+  {
+    "id": "R30",
+    "module": "visual-pacing",
+    "source_page": 6,
+    "action": "建立一致模板",
+    "metric": "完播率"
+  },
+  {
+    "id": "R31",
+    "module": "comment-engine",
+    "source_page": 7,
+    "action": "提出真实开放问题",
+    "metric": "有效评论率"
+  },
+  {
+    "id": "R32",
+    "module": "comment-engine",
+    "source_page": 7,
+    "action": "测试低门槛问题",
+    "metric": "有效评论率"
+  },
+  {
+    "id": "R33",
+    "module": "comment-engine",
+    "source_page": 7,
+    "action": "作者明确身份补充资料",
+    "metric": "有效评论率"
+  },
+  {
+    "id": "R34",
+    "module": "comment-engine",
+    "source_page": 7,
+    "action": "及时真实回复",
+    "metric": "有效评论率"
+  },
+  {
+    "id": "R35",
+    "module": "comment-engine",
+    "source_page": 7,
+    "action": "从评论提炼新选题",
+    "metric": "有效评论率"
+  },
+  {
+    "id": "R36",
+    "module": "viral-remix",
+    "source_page": 8,
+    "action": "拆解题钩结构情绪",
+    "metric": "相对表现"
+  },
+  {
+    "id": "R37",
+    "module": "viral-remix",
+    "source_page": 8,
+    "action": "跨行业借鉴抽象结构",
+    "metric": "相对表现"
+  },
+  {
+    "id": "R38",
+    "module": "viral-remix",
+    "source_page": 8,
+    "action": "建立原创句式库",
+    "metric": "相对表现"
+  },
+  {
+    "id": "R39",
+    "module": "viral-remix",
+    "source_page": 8,
+    "action": "更新旧主题证据",
+    "metric": "相对表现"
+  },
+  {
+    "id": "R40",
+    "module": "viral-remix",
+    "source_page": 8,
+    "action": "加入独立原创价值",
+    "metric": "相对表现"
+  },
+  {
+    "id": "R41",
+    "module": "content-repurpose",
+    "source_page": 9,
+    "action": "制作有证据母稿",
+    "metric": "单位工时产出"
+  },
+  {
+    "id": "R42",
+    "module": "content-repurpose",
+    "source_page": 9,
+    "action": "按平台重写",
+    "metric": "单位工时产出"
+  },
+  {
+    "id": "R43",
+    "module": "content-repurpose",
+    "source_page": 9,
+    "action": "先小规模测试再扩展",
+    "metric": "单位工时产出"
+  },
+  {
+    "id": "R44",
+    "module": "content-repurpose",
+    "source_page": 9,
+    "action": "批量制作与排期",
+    "metric": "单位工时产出"
+  },
+  {
+    "id": "R45",
+    "module": "content-repurpose",
+    "source_page": 9,
+    "action": "合规跨渠道引导",
+    "metric": "单位工时产出"
+  },
+  {
+    "id": "R46",
+    "module": "traffic-to-revenue",
+    "source_page": 10,
+    "action": "定位高意向受众",
+    "metric": "线索转化率"
+  },
+  {
+    "id": "R47",
+    "module": "traffic-to-revenue",
+    "source_page": 10,
+    "action": "提供真实免费资源",
+    "metric": "线索转化率"
+  },
+  {
+    "id": "R48",
+    "module": "traffic-to-revenue",
+    "source_page": 10,
+    "action": "经同意培育线索",
+    "metric": "线索转化率"
+  },
+  {
+    "id": "R49",
+    "module": "traffic-to-revenue",
+    "source_page": 10,
+    "action": "建立透明产品阶梯",
+    "metric": "线索转化率"
+  },
+  {
+    "id": "R50",
+    "module": "traffic-to-revenue",
+    "source_page": 10,
+    "action": "交付复盘与授权案例",
+    "metric": "线索转化率"
+  }
+]

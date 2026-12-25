@@ -1,0 +1,502 @@
+[
+  {
+    "id": "M01",
+    "module": "mental-models",
+    "book": "穷查理宝典",
+    "source_page": 1,
+    "source_item": 1,
+    "name": "跨学科分析",
+    "action": "列出三个不同领域的解释及适用边界",
+    "acceptance": "提交可检查的列出三个不同领域的解释及适用边界记录；缺失标为待验证"
+  },
+  {
+    "id": "M02",
+    "module": "mental-models",
+    "book": "穷查理宝典",
+    "source_page": 1,
+    "source_item": 2,
+    "name": "逆向推演",
+    "action": "列出五个失败原因及预防措施",
+    "acceptance": "提交可检查的列出五个失败原因及预防措施记录；缺失标为待验证"
+  },
+  {
+    "id": "M03",
+    "module": "mental-models",
+    "book": "穷查理宝典",
+    "source_page": 1,
+    "source_item": 3,
+    "name": "偏差共振",
+    "action": "识别相互强化的偏差及反证",
+    "acceptance": "提交可检查的识别相互强化的偏差及反证记录；缺失标为待验证"
+  },
+  {
+    "id": "M04",
+    "module": "mental-models",
+    "book": "穷查理宝典",
+    "source_page": 1,
+    "source_item": 4,
+    "name": "能力圈",
+    "action": "标记已知未知及专家需求",
+    "acceptance": "提交可检查的标记已知未知及专家需求记录；缺失标为待验证"
+  },
+  {
+    "id": "M05",
+    "module": "mental-models",
+    "book": "穷查理宝典",
+    "source_page": 1,
+    "source_item": 5,
+    "name": "激励分析",
+    "action": "列出利益相关者收益与责任",
+    "acceptance": "提交可检查的列出利益相关者收益与责任记录；缺失标为待验证"
+  },
+  {
+    "id": "M06",
+    "module": "principle-engine",
+    "book": "原则",
+    "source_page": 2,
+    "source_item": 1,
+    "name": "错误复盘",
+    "action": "记录预期实际差异及防错规则",
+    "acceptance": "提交可检查的记录预期实际差异及防错规则记录；缺失标为待验证"
+  },
+  {
+    "id": "M07",
+    "module": "principle-engine",
+    "book": "原则",
+    "source_page": 2,
+    "source_item": 2,
+    "name": "五步迭代",
+    "action": "定义目标问题根因方案执行指标",
+    "acceptance": "提交可检查的定义目标问题根因方案执行指标记录；缺失标为待验证"
+  },
+  {
+    "id": "M08",
+    "module": "principle-engine",
+    "book": "原则",
+    "source_page": 2,
+    "source_item": 3,
+    "name": "求真",
+    "action": "记录异议及可证伪条件",
+    "acceptance": "提交可检查的记录异议及可证伪条件记录；缺失标为待验证"
+  },
+  {
+    "id": "M09",
+    "module": "principle-engine",
+    "book": "原则",
+    "source_page": 2,
+    "source_item": 4,
+    "name": "可信度",
+    "action": "按相关经验和证据质量评估意见",
+    "acceptance": "提交可检查的按相关经验和证据质量评估意见记录；缺失标为待验证"
+  },
+  {
+    "id": "M10",
+    "module": "principle-engine",
+    "book": "原则",
+    "source_page": 2,
+    "source_item": 5,
+    "name": "系统视角",
+    "action": "定位流程故障而非归咎个人",
+    "acceptance": "提交可检查的定位流程故障而非归咎个人记录；缺失标为待验证"
+  },
+  {
+    "id": "M11",
+    "module": "tail-risk",
+    "book": "黑天鹅",
+    "source_page": 3,
+    "source_item": 1,
+    "name": "尾部风险",
+    "action": "构造极端情景及损失上限",
+    "acceptance": "提交可检查的构造极端情景及损失上限记录；缺失标为待验证"
+  },
+  {
+    "id": "M12",
+    "module": "tail-risk",
+    "book": "黑天鹅",
+    "source_page": 3,
+    "source_item": 2,
+    "name": "火鸡错觉",
+    "action": "检查历史样本未覆盖的风险",
+    "acceptance": "提交可检查的检查历史样本未覆盖的风险记录；缺失标为待验证"
+  },
+  {
+    "id": "M13",
+    "module": "tail-risk",
+    "book": "黑天鹅",
+    "source_page": 3,
+    "source_item": 3,
+    "name": "叙事谬误",
+    "action": "提出替代解释并区分因果",
+    "acceptance": "提交可检查的提出替代解释并区分因果记录；缺失标为待验证"
+  },
+  {
+    "id": "M14",
+    "module": "tail-risk",
+    "book": "黑天鹅",
+    "source_page": 3,
+    "source_item": 4,
+    "name": "非对称机会",
+    "action": "核算最大损失及潜在收益",
+    "acceptance": "提交可检查的核算最大损失及潜在收益记录；缺失标为待验证"
+  },
+  {
+    "id": "M15",
+    "module": "tail-risk",
+    "book": "黑天鹅",
+    "source_page": 3,
+    "source_item": 5,
+    "name": "杠铃策略",
+    "action": "区分核心保障和有预算的探索",
+    "acceptance": "提交可检查的区分核心保障和有预算的探索记录；缺失标为待验证"
+  },
+  {
+    "id": "M16",
+    "module": "antifragile",
+    "book": "反脆弱",
+    "source_page": 4,
+    "source_item": 1,
+    "name": "脆弱性",
+    "action": "比较冲击前后系统表现",
+    "acceptance": "提交可检查的比较冲击前后系统表现记录；缺失标为待验证"
+  },
+  {
+    "id": "M17",
+    "module": "antifragile",
+    "book": "反脆弱",
+    "source_page": 4,
+    "source_item": 2,
+    "name": "选择权",
+    "action": "设计可撤回的小实验",
+    "acceptance": "提交可检查的设计可撤回的小实验记录；缺失标为待验证"
+  },
+  {
+    "id": "M18",
+    "module": "antifragile",
+    "book": "反脆弱",
+    "source_page": 4,
+    "source_item": 3,
+    "name": "减法",
+    "action": "识别可移除的复杂度并测试副作用",
+    "acceptance": "提交可检查的识别可移除的复杂度并测试副作用记录；缺失标为待验证"
+  },
+  {
+    "id": "M19",
+    "module": "antifragile",
+    "book": "反脆弱",
+    "source_page": 4,
+    "source_item": 4,
+    "name": "林迪效应",
+    "action": "核查长期存续及环境变化",
+    "acceptance": "提交可检查的核查长期存续及环境变化记录；缺失标为待验证"
+  },
+  {
+    "id": "M20",
+    "module": "antifragile",
+    "book": "反脆弱",
+    "source_page": 4,
+    "source_item": 5,
+    "name": "责任对称",
+    "action": "披露建议者利益冲突及责任",
+    "acceptance": "提交可检查的披露建议者利益冲突及责任记录；缺失标为待验证"
+  },
+  {
+    "id": "M21",
+    "module": "systems-thinking",
+    "book": "系统之美",
+    "source_page": 5,
+    "source_item": 1,
+    "name": "存量流量",
+    "action": "定义单位时间及净变化",
+    "acceptance": "提交可检查的定义单位时间及净变化记录；缺失标为待验证"
+  },
+  {
+    "id": "M22",
+    "module": "systems-thinking",
+    "book": "系统之美",
+    "source_page": 5,
+    "source_item": 2,
+    "name": "反馈回路",
+    "action": "标记因果方向延迟与增强调节环",
+    "acceptance": "提交可检查的标记因果方向延迟与增强调节环记录；缺失标为待验证"
+  },
+  {
+    "id": "M23",
+    "module": "systems-thinking",
+    "book": "系统之美",
+    "source_page": 5,
+    "source_item": 3,
+    "name": "政策阻力",
+    "action": "识别目标冲突与反作用",
+    "acceptance": "提交可检查的识别目标冲突与反作用记录；缺失标为待验证"
+  },
+  {
+    "id": "M24",
+    "module": "systems-thinking",
+    "book": "系统之美",
+    "source_page": 5,
+    "source_item": 4,
+    "name": "杠杆点",
+    "action": "比较参数规则信息流和目标变更",
+    "acceptance": "提交可检查的比较参数规则信息流和目标变更记录；缺失标为待验证"
+  },
+  {
+    "id": "M25",
+    "module": "systems-thinking",
+    "book": "系统之美",
+    "source_page": 5,
+    "source_item": 5,
+    "name": "信息反馈",
+    "action": "定义反馈对象频率与纠偏动作",
+    "acceptance": "提交可检查的定义反馈对象频率与纠偏动作记录；缺失标为待验证"
+  },
+  {
+    "id": "M26",
+    "module": "structured-thinking",
+    "book": "金字塔原理",
+    "source_page": 6,
+    "source_item": 1,
+    "name": "结论先行",
+    "action": "先写结论及支持证据",
+    "acceptance": "提交可检查的先写结论及支持证据记录；缺失标为待验证"
+  },
+  {
+    "id": "M27",
+    "module": "structured-thinking",
+    "book": "金字塔原理",
+    "source_page": 6,
+    "source_item": 2,
+    "name": "MECE",
+    "action": "定义分类边界并检查遗漏重叠",
+    "acceptance": "提交可检查的定义分类边界并检查遗漏重叠记录；缺失标为待验证"
+  },
+  {
+    "id": "M28",
+    "module": "structured-thinking",
+    "book": "金字塔原理",
+    "source_page": 6,
+    "source_item": 3,
+    "name": "SCQA",
+    "action": "写背景冲突问题答案",
+    "acceptance": "提交可检查的写背景冲突问题答案记录；缺失标为待验证"
+  },
+  {
+    "id": "M29",
+    "module": "structured-thinking",
+    "book": "金字塔原理",
+    "source_page": 6,
+    "source_item": 4,
+    "name": "归类",
+    "action": "按主题压缩要点但保留必要细节",
+    "acceptance": "提交可检查的按主题压缩要点但保留必要细节记录；缺失标为待验证"
+  },
+  {
+    "id": "M30",
+    "module": "structured-thinking",
+    "book": "金字塔原理",
+    "source_page": 6,
+    "source_item": 5,
+    "name": "逻辑排序",
+    "action": "声明时间结构或重要性排序依据",
+    "acceptance": "提交可检查的声明时间结构或重要性排序依据记录；缺失标为待验证"
+  },
+  {
+    "id": "M31",
+    "module": "critical-thinking",
+    "book": "批判性思维工具",
+    "source_page": 7,
+    "source_item": 1,
+    "name": "论证拆解",
+    "action": "记录目的问题信息推论概念假设视角后果",
+    "acceptance": "提交可检查的记录目的问题信息推论概念假设视角后果记录；缺失标为待验证"
+  },
+  {
+    "id": "M32",
+    "module": "critical-thinking",
+    "book": "批判性思维工具",
+    "source_page": 7,
+    "source_item": 2,
+    "name": "隐含假设",
+    "action": "列出必要前提及检验方式",
+    "acceptance": "提交可检查的列出必要前提及检验方式记录；缺失标为待验证"
+  },
+  {
+    "id": "M33",
+    "module": "critical-thinking",
+    "book": "批判性思维工具",
+    "source_page": 7,
+    "source_item": 3,
+    "name": "公平审查",
+    "action": "对支持反对观点采用同一标准",
+    "acceptance": "提交可检查的对支持反对观点采用同一标准记录；缺失标为待验证"
+  },
+  {
+    "id": "M34",
+    "module": "critical-thinking",
+    "book": "批判性思维工具",
+    "source_page": 7,
+    "source_item": 4,
+    "name": "质量标准",
+    "action": "检查清晰准确精确相关深度广度逻辑重要性公平",
+    "acceptance": "提交可检查的检查清晰准确精确相关深度广度逻辑重要性公平记录；缺失标为待验证"
+  },
+  {
+    "id": "M35",
+    "module": "critical-thinking",
+    "book": "批判性思维工具",
+    "source_page": 7,
+    "source_item": 5,
+    "name": "刻意练习",
+    "action": "记录判断错误及下次检验任务",
+    "acceptance": "提交可检查的记录判断错误及下次检验任务记录；缺失标为待验证"
+  },
+  {
+    "id": "M36",
+    "module": "decision-engine",
+    "book": "清晰思考",
+    "source_page": 8,
+    "source_item": 1,
+    "name": "默认反应",
+    "action": "识别情绪自我从众惯性",
+    "acceptance": "提交可检查的识别情绪自我从众惯性记录；缺失标为待验证"
+  },
+  {
+    "id": "M37",
+    "module": "decision-engine",
+    "book": "清晰思考",
+    "source_page": 8,
+    "source_item": 2,
+    "name": "战略位置",
+    "action": "检查资源缓冲及备选路径",
+    "acceptance": "提交可检查的检查资源缓冲及备选路径记录；缺失标为待验证"
+  },
+  {
+    "id": "M38",
+    "module": "decision-engine",
+    "book": "清晰思考",
+    "source_page": 8,
+    "source_item": 3,
+    "name": "可逆性",
+    "action": "记录撤回成本和审批要求",
+    "acceptance": "提交可检查的记录撤回成本和审批要求记录；缺失标为待验证"
+  },
+  {
+    "id": "M39",
+    "module": "decision-engine",
+    "book": "清晰思考",
+    "source_page": 8,
+    "source_item": 4,
+    "name": "环境护栏",
+    "action": "设计默认限制及例外流程",
+    "acceptance": "提交可检查的设计默认限制及例外流程记录；缺失标为待验证"
+  },
+  {
+    "id": "M40",
+    "module": "decision-engine",
+    "book": "清晰思考",
+    "source_page": 8,
+    "source_item": 5,
+    "name": "过程质量",
+    "action": "分别记录事前判断与事后结果",
+    "acceptance": "提交可检查的分别记录事前判断与事后结果记录；缺失标为待验证"
+  },
+  {
+    "id": "M41",
+    "module": "knowledge-distill",
+    "book": "如何阅读一本书",
+    "source_page": 9,
+    "source_item": 1,
+    "name": "阅读层次",
+    "action": "选择基础检视分析或主题阅读",
+    "acceptance": "提交可检查的选择基础检视分析或主题阅读记录；缺失标为待验证"
+  },
+  {
+    "id": "M42",
+    "module": "knowledge-distill",
+    "book": "如何阅读一本书",
+    "source_page": 9,
+    "source_item": 2,
+    "name": "检视阅读",
+    "action": "检查目录序言结论及相关章节",
+    "acceptance": "提交可检查的检查目录序言结论及相关章节记录；缺失标为待验证"
+  },
+  {
+    "id": "M43",
+    "module": "knowledge-distill",
+    "book": "如何阅读一本书",
+    "source_page": 9,
+    "source_item": 3,
+    "name": "主动四问",
+    "action": "记录主旨论证可信度应用",
+    "acceptance": "提交可检查的记录主旨论证可信度应用记录；缺失标为待验证"
+  },
+  {
+    "id": "M44",
+    "module": "knowledge-distill",
+    "book": "如何阅读一本书",
+    "source_page": 9,
+    "source_item": 4,
+    "name": "主动笔记",
+    "action": "用自己的语言复述并定位来源",
+    "acceptance": "提交可检查的用自己的语言复述并定位来源记录；缺失标为待验证"
+  },
+  {
+    "id": "M45",
+    "module": "knowledge-distill",
+    "book": "如何阅读一本书",
+    "source_page": 9,
+    "source_item": 5,
+    "name": "主题阅读",
+    "action": "比较多个来源的共识冲突和空白",
+    "acceptance": "提交可检查的比较多个来源的共识冲突和空白记录；缺失标为待验证"
+  },
+  {
+    "id": "M46",
+    "module": "decision-hygiene",
+    "book": "噪声",
+    "source_page": 10,
+    "source_item": 1,
+    "name": "偏差噪声",
+    "action": "分别测量参考值偏离与评分离散",
+    "acceptance": "提交可检查的分别测量参考值偏离与评分离散记录；缺失标为待验证"
+  },
+  {
+    "id": "M47",
+    "module": "decision-hygiene",
+    "book": "噪声",
+    "source_page": 10,
+    "source_item": 2,
+    "name": "情境噪声",
+    "action": "统一评估条件并记录干扰",
+    "acceptance": "提交可检查的统一评估条件并记录干扰记录；缺失标为待验证"
+  },
+  {
+    "id": "M48",
+    "module": "decision-hygiene",
+    "book": "噪声",
+    "source_page": 10,
+    "source_item": 3,
+    "name": "独立判断",
+    "action": "讨论前独立提交评分",
+    "acceptance": "提交可检查的讨论前独立提交评分记录；缺失标为待验证"
+  },
+  {
+    "id": "M49",
+    "module": "decision-hygiene",
+    "book": "噪声",
+    "source_page": 10,
+    "source_item": 4,
+    "name": "结构化评分",
+    "action": "预定义维度锚点及权重",
+    "acceptance": "提交可检查的预定义维度锚点及权重记录；缺失标为待验证"
+  },
+  {
+    "id": "M50",
+    "module": "decision-hygiene",
+    "book": "噪声",
+    "source_page": 10,
+    "source_item": 5,
+    "name": "决策卫生",
+    "action": "保存原始评分聚合方法和复核记录",
+    "acceptance": "提交可检查的保存原始评分聚合方法和复核记录记录；缺失标为待验证"
+  }
+]

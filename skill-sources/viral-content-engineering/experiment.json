@@ -1,0 +1,20 @@
+{
+  "idea_id": "demo-001",
+  "platform": "demo",
+  "metric": "3s_retention",
+  "window": "7 days",
+  "rule_ids": [
+    "R01",
+    "R05"
+  ],
+  "min_sample": 100,
+  "control": {
+    "numerator": 40,
+    "denominator": 100
+  },
+  "variant": {
+    "numerator": 55,
+    "denominator": 100
+  },
+  "approval_status": "draft"
+}

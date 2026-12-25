@@ -1,0 +1,26 @@
+test_absolute (test_verify.Tests.test_absolute) ... ok
+test_approval (test_verify.Tests.test_approval) ... ok
+test_bad_counts (test_verify.Tests.test_bad_counts) ... ok
+test_bad_rule (test_verify.Tests.test_bad_rule) ... ok
+test_bool (test_verify.Tests.test_bool) ... ok
+test_coverage (test_verify.Tests.test_coverage) ... ok
+test_empty (test_verify.Tests.test_empty) ... ok
+test_lift (test_verify.Tests.test_lift) ... ok
+test_missing (test_verify.Tests.test_missing) ... ok
+test_no_causality (test_verify.Tests.test_no_causality) ... ok
+test_small (test_verify.Tests.test_small) ... ok
+test_zero (test_verify.Tests.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK
+
+{
+  "status": "descriptive_only",
+  "control_rate": 0.4,
+  "variant_rate": 0.55,
+  "absolute_lift": 0.15000000000000002,
+  "relative_lift": 0.375,
+  "causal_claim": false
+}
