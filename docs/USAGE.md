@@ -17,7 +17,7 @@ This repository contains reusable, locally verifiable AI skills. Each package is
 2. Unzip it into your local skills workspace.
 3. Read the package's `SKILL.md` before execution.
 4. Install the folder with your agent's supported skills loader, or reference the `SKILL.md` directly in your agent workspace.
-5. Run the included validator against the example input before using real business data.
+5. Run the included validator against the example input before using real business data.\n6. To validate every committed archive locally, run `python scripts/verify_skill_archives.py` from the repository root. This checks the manifest, ZIP CRCs, required files and bundled unit tests.
 
 These packages are plain files. They do not install themselves into ChatGPT or Codex automatically.
 
@@ -94,6 +94,6 @@ docs/
   USAGE.md
 ```
 
-## Versioning
+## Repository-wide validation\n\nThe GitHub Actions workflow `.github/workflows/validate-skill-packages.yml` runs when skill packages or their validator change, and can also be started manually from the Actions tab. It executes `scripts/verify_skill_archives.py` against every archive listed in `skill-packages/manifest.json`. A green workflow run is required before treating a package release as verified.\n\n## Versioning
 
 Keep each skill's version in its package name and its own `SKILL.md`. Record source coverage, missing source material, validation output and known limitations when releasing a new version.
