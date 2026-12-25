@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "repository": "andrew138288-ship-it/marketing-engineering-skills",
+  "packages": [
+    {
+      "id": "mental-models-decision",
+      "version": "1.0.0",
+      "archive": "mental-models-decision-v1.0.0.zip",
+      "description": "Evidence-based decisions, model selection, risk review and post-decision learning",
+      "validation": "GitHub Actions ZIP integrity and required-file check"
+    },
+    {
+      "id": "ecommerce-product-intelligence",
+      "version": "1.0.0",
+      "archive": "ecommerce-product-intelligence-v1.0.0.zip",
+      "description": "Product research, sourcing, unit economics, testing, channel and inventory decisions",
+      "validation": "GitHub Actions ZIP integrity and required-file check"
+    },
+    {
+      "id": "viral-content-engineering",
+      "version": "0.1.0",
+      "archive": "viral-content-engineering-v0.1.0.zip",
+      "description": "Evidence-led topic discovery, hooks, platform adaptation and controlled content experiments",
+      "validation": "GitHub Actions ZIP integrity and required-file check"
+    }
+  ]
+}
