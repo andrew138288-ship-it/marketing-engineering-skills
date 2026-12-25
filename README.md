@@ -1,5 +1,7 @@
 # Marketing Engineering Skills
 
+[全部技能包使用说明](docs/USAGE.md) · [Skill package index](skill-packages/README.md)
+
 [English](README.en.md) · [技能入口](skills/marketing-engineering/SKILL.md) · [20 项工作流](skills/marketing-engineering/references/workflows.md) · [适配器协议](skills/marketing-engineering/references/adapters.md)
 
 **v0.6.0 · Python 标准库 · SQLite · 离线演练**
