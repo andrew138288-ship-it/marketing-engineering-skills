@@ -86,13 +86,21 @@ python -m unittest -v
 ## Repository layout
 
 ```text
-skill-packages/
-  mental-models-decision-v1.0.0.zip
-  ecommerce-product-intelligence-v1.0.0.zip
-  viral-content-engineering-v0.1.0.zip
+skill-sources/                 # Editable, version-controlled source for all three skills
+  mental-models-decision/
+  ecommerce-product-intelligence/
+  viral-content-engineering/
+skill-packages/                # Reproducible distributable ZIPs + manifest
+scripts/
+  build_skill_archives.py
+  verify_skill_archives.py
+.github/workflows/
+  validate-skill-packages.yml
 docs/
   USAGE.md
 ```
+
+To rebuild the distributable ZIPs from source, run `python scripts/build_skill_archives.py`. Then run `python scripts/verify_skill_archives.py` to validate the manifest, ZIP CRCs, required files and bundled tests.
 
 ## Repository-wide validation\n\nThe GitHub Actions workflow `.github/workflows/validate-skill-packages.yml` runs when skill packages or their validator change, and can also be started manually from the Actions tab. It executes `scripts/verify_skill_archives.py` against every archive listed in `skill-packages/manifest.json`. A green workflow run is required before treating a package release as verified.\n\n## Versioning
 
