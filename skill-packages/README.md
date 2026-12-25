@@ -1,13 +1,13 @@
 # Skill Package Index
 
-This folder is the catalog for generated, independently testable skill packages.
+The following generated, versioned skill archives are committed in this repository.
 
-## Package inventory
-
-| Package | Version | Scope | Source archive status |
+| Package | Version | Scope | Download |
 |---|---:|---|---|
-| Mental Models & Decision Intelligence | 1.0.0 | Decision models, evidence discipline, risk review | Awaiting binary package commit |
-| Ecommerce Product Intelligence | 1.0.0 | Blue-ocean research, sourcing, product tests, profit and inventory | Awaiting binary package commit |
-| Viral Content Engineering | 0.1.0 | Topic research, hooks, platform adaptation, experiments | Awaiting binary package commit |
+| Mental Models & Decision Intelligence | 1.0.0 | Decision models, evidence discipline, risk review | [ZIP](mental-models-decision-v1.0.0.zip) |
+| Ecommerce Product Intelligence | 1.0.0 | Product research, sourcing, tests, unit economics and inventory | [ZIP](ecommerce-product-intelligence-v1.0.0.zip) |
+| Viral Content Engineering | 0.1.0 | Topic research, hooks, platform adaptation and controlled experiments | [ZIP](viral-content-engineering-v0.1.0.zip) |
 
-The usage guide is in [docs/USAGE.md](../docs/USAGE.md). This index deliberately does not claim that the ZIP archives are present until their Git objects are committed and verified.
+Each ZIP contains its `SKILL.md`, machine-readable rules, validator, sample input, README and test report.
+
+See [the unified usage guide](../docs/USAGE.md) for installation, prompts, validation commands and safety limitations.
