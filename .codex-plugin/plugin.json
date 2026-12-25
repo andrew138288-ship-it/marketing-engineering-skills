@@ -1,0 +1,17 @@
+{
+  "description": "Evidence-grounded marketing engineering and dry-run automation",
+  "interface": {
+    "capabilities": [
+      "Marketing strategy",
+      "Growth workflow automation"
+    ],
+    "category": "Productivity",
+    "developerName": "Andrew",
+    "displayName": "Marketing Engineering",
+    "longDescription": "Coordinate research, strategy, content, search, advertising, outbound, retention and analytics with local dry-run controls.",
+    "shortDescription": "Marketing engineering workflows"
+  },
+  "name": "marketing-engineering",
+  "skills": "./skills/",
+  "version": "0.6.0"
+}

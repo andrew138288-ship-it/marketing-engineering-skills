@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "project_id": {
+      "type": "string"
+    },
+    "task_id": {
+      "type": "string"
+    },
+    "route": {
+      "type": "string"
+    },
+    "state": {
+      "enum": [
+        "ready",
+        "blocked",
+        "stopped",
+        "approval_required"
+      ]
+    },
+    "decision": {
+      "type": [
+        "string",
+        "object"
+      ]
+    },
+    "external_executed": {
+      "const": false
+    }
+  },
+  "required": [
+    "project_id",
+    "task_id",
+    "route",
+    "state",
+    "decision",
+    "external_executed"
+  ]
+}
